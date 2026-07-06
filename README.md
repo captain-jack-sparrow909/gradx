@@ -41,3 +41,8 @@ print(f"{b.grad:.4f}")   #prints 645.5773; equivalent to dg/db
 ### Neural Networks:
 
 are just mathematical expressions, it take input data as input and it take the weights of NN as input, the outputs are predictions of your NN or loss function.
+
+
+### what is derivate:
+if you add a small h to a function f(a) i-e: f(a + h) and then subtract f(a) from it and then divide it by h, where does the slop tend to go
+    L = f(a + h) - f(a)/h
